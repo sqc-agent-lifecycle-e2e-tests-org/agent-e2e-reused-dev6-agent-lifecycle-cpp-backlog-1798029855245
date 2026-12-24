@@ -1,4 +1,5 @@
 int backlogValue() {
-    int* value = nullptr;
+    int data = 0;
+    int* value = &data;
     return *value;
 }
