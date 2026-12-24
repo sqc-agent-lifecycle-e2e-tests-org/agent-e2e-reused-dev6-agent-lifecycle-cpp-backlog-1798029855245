@@ -4,6 +4,8 @@ int main(int argc, char **argv) {
     switch (argc) {
     case 1:
         std::puts("one");
+        std::puts("two");
+        break;
     case 2:
         std::puts("two");
         break;
